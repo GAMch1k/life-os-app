@@ -10,7 +10,7 @@ phoneMinSdk = "34"
 wearMinSdk = "33"
 buildTools = "36.1.0"   # must match tools/builder/Dockerfile
 
-agp = "9.5.2"
+agp = "9.5.3"
 kotlin = "2.4.21"
 composeBom = "2026.11.01"
 wearCompose = "1.7.1"
@@ -43,7 +43,7 @@ glance = "1.2.0"
 # the phone's ADB key) is pinned to the BouncyCastle version libadb 3.1.1 is
 # built against.
 libadb = "3.1.1"
-conscrypt = "2.9.0"
+conscrypt = "2.10.0"
 bouncycastle = "1.87"
 # Pairing (P21-06): reading the pairing QR code from a photo the camera app
 # took, so the app needs no camera permission. ZXing core, Apache-2.0, pure
