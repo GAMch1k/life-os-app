@@ -48,7 +48,7 @@ bouncycastle = "1.87"
 # Pairing (P21-06): reading the pairing QR code from a photo the camera app
 # took, so the app needs no camera permission. ZXing core, Apache-2.0, pure
 # Java; nothing of ML Kit or CameraX.
-zxing = "3.5.4"
+zxing = "3.6.0"
 
 # Build tools only, never in an APK (SEC-APP). AGP 9.5.2, the newest 9.x,
 # brings these libraries in versions with security advisories, on its own
